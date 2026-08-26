@@ -40,10 +40,10 @@
         </a>
 
         <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
-          <a href="#research">Research</a>
-          <a href="#impact">Impact</a>
           <a href="#publications">Publications</a>
           <a href="#activities">Activities</a>
+          <a href="#impact">Impact</a>
+          <a href="#research">Research</a>
           <a href="#contact">Contact</a>
         </nav>
 
@@ -77,8 +77,8 @@
           </p>
 
           <div class="hero-actions">
-            <a class="button button-primary" href="#research">
-              Explore my research
+            <a class="button button-primary" href="#publications">
+              View selected work
               <i data-lucide="arrow-down-right" aria-hidden="true"></i>
             </a>
             <a
@@ -108,182 +108,13 @@
           </dl>
         </div>
 
-        <div class="hero-visual reveal" aria-label="Portrait of Woonghee Lee and research diagram">
+        <div class="hero-visual reveal" aria-label="Portrait of Woonghee Lee">
           <div class="portrait-frame">
             <div class="portrait-label mono">ISSLAB / KOREA UNIVERSITY</div>
             <img src="assets/profile.jpg" alt="Portrait of Woonghee Lee" width="256" height="341" />
             <span class="portrait-index mono" aria-hidden="true">01</span>
           </div>
 
-          <div class="system-map" aria-hidden="true">
-            <div class="map-label mono">OBSERVATION SURFACE</div>
-            <div class="map-flow">
-              <span>APP</span>
-              <i data-lucide="chevron-right"></i>
-              <span>WEBVIEW</span>
-              <i data-lucide="chevron-right"></i>
-              <span class="map-alert">TLS?</span>
-              <i data-lucide="chevron-right"></i>
-              <span>WEB</span>
-            </div>
-            <div class="map-scan"><span></span></div>
-          </div>
-        </div>
-      </section>
-
-      <section class="manifesto" aria-label="Research statement">
-        <div class="shell manifesto-inner reveal">
-          <p class="section-kicker">Research statement</p>
-          <p class="manifesto-text">
-            My work sits at the boundary between <em>systems as designed</em> and
-            <em>systems in the wild</em>—finding security gaps, measuring their impact at scale,
-            and turning observations into evidence.
-          </p>
-        </div>
-      </section>
-
-      <section class="section shell" id="research" aria-labelledby="research-title">
-        <div class="section-heading reveal">
-          <div>
-            <p class="section-kicker">01 / Research</p>
-            <h2 id="research-title">What I investigate</h2>
-          </div>
-          <p>
-            Four connected lines of inquiry across client behavior, adversarial ecosystems,
-            privacy boundaries, and the infrastructure beneath the web.
-          </p>
-        </div>
-
-        <div class="research-list">
-          <article class="research-item reveal">
-            <span class="research-number mono">01</span>
-            <div>
-              <h3>Certificate validation in mobile &amp; in-app browsers</h3>
-              <p>Testing whether embedded browsing surfaces preserve the trust guarantees users expect from the open web.</p>
-            </div>
-            <i data-lucide="shield-check" aria-hidden="true"></i>
-          </article>
-
-          <article class="research-item reveal">
-            <span class="research-number mono">02</span>
-            <div>
-              <h3>Measurement of the phishing ecosystem</h3>
-              <p>Studying phishing kits, shared scripts, infrastructure, and evasion techniques through large-scale measurements.</p>
-            </div>
-            <i data-lucide="scan-search" aria-hidden="true"></i>
-          </article>
-
-          <article class="research-item reveal">
-            <span class="research-number mono">03</span>
-            <div>
-              <h3>Privacy leakage in the Android ecosystem</h3>
-              <p>Following sensitive data across apps, in-app browsers, WebViews, and the third-party SDKs connecting them.</p>
-            </div>
-            <i data-lucide="smartphone" aria-hidden="true"></i>
-          </article>
-
-          <article class="research-item reveal">
-            <span class="research-number mono">04</span>
-            <div>
-              <h3>Security of web infrastructure</h3>
-              <p>Analyzing security boundaries and unexpected interactions among CAPTCHAs, WAFs, CDNs, and modern protocols.</p>
-            </div>
-            <i data-lucide="network" aria-hidden="true"></i>
-          </article>
-        </div>
-      </section>
-
-      <section class="impact-section" id="impact" aria-labelledby="impact-title">
-        <div class="shell impact-inner">
-          <div class="impact-heading reveal">
-            <p class="section-kicker">02 / Responsible disclosure</p>
-            <h2 id="impact-title">From research to <em>real-world impact.</em></h2>
-            <p>
-              Vulnerabilities uncovered through our SPCA research were reported to AWS through
-              coordinated disclosure, resulting in two CVE assignments for HTTP/2 request-body inspection issues in AWS WAF.
-            </p>
-          </div>
-
-          <div class="cve-summary reveal" aria-label="Two CVEs resulting from the SPCA research">
-            <div class="cve-count">
-              <strong>02</strong>
-              <span class="mono">CVEs ISSUED</span>
-            </div>
-
-            <div class="cve-list">
-              <a
-                href="https://www.cve.org/CVERecord?id=CVE-2026-13762"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <span>
-                  <strong>CVE-2026-13762</strong>
-                  <small>AWS WAF with CloudFront</small>
-                </span>
-                <i data-lucide="arrow-up-right" aria-hidden="true"></i>
-              </a>
-              <a
-                href="https://www.cve.org/CVERecord?id=CVE-2026-13763"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <span>
-                  <strong>CVE-2026-13763</strong>
-                  <small>AWS WAF with Application Load Balancer</small>
-                </span>
-                <i data-lucide="arrow-up-right" aria-hidden="true"></i>
-              </a>
-            </div>
-          </div>
-
-          <div class="disclosure-note reveal">
-            <i data-lucide="badge-check" aria-hidden="true"></i>
-            <p>
-              AWS publicly acknowledged <strong>Kyungrok Choi, Woonghee Lee, and Junbeom Hur</strong>
-              of Korea University ISSLab for collaborating through the coordinated vulnerability disclosure process.
-            </p>
-            <a
-              class="button impact-button"
-              href="https://aws.amazon.com/ko/security/security-bulletins/2026-048-aws/"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              AWS security bulletin
-              <i data-lucide="arrow-up-right" aria-hidden="true"></i>
-            </a>
-          </div>
-
-          <div class="press-coverage reveal">
-            <div class="press-heading">
-              <p class="section-kicker">In the press</p>
-              <p class="mono">SPCA / WWW ’26</p>
-            </div>
-            <div class="press-list">
-              <a href="https://www.etnews.com/20260709000261" target="_blank" rel="noopener noreferrer">
-                <span class="press-source mono">ETNEWS</span>
-                <strong>인터넷 보안 ‘사각지대’ 찾은 고려대…방화벽 우회 공격 가능성 차단</strong>
-                <i data-lucide="arrow-up-right" aria-hidden="true"></i>
-              </a>
-              <a
-                href="https://www.edaily.co.kr/News/Read?newsId=03663766645512880&amp;mediaCodeNo=257"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <span class="press-source mono">EDAILY</span>
-                <strong>AWS도 놓친 보안 허점…웹 보안 새 공격 기법 선제 규명</strong>
-                <i data-lucide="arrow-up-right" aria-hidden="true"></i>
-              </a>
-              <a
-                href="https://www.newstnt.com/news/articleView.html?idxno=709568"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <span class="press-source mono">NEWS T&amp;T</span>
-                <strong>HTTP/2 파싱 차이로 웹 방화벽 뚫렸다…‘SPCA’로 AWS 취약점 등록 유도</strong>
-                <i data-lucide="arrow-up-right" aria-hidden="true"></i>
-              </a>
-            </div>
-          </div>
         </div>
       </section>
 
@@ -291,7 +122,7 @@
         <div class="shell">
           <div class="section-heading reveal">
             <div>
-              <p class="section-kicker">03 / Publications</p>
+              <p class="section-kicker">01 / Publications</p>
               <h2 id="publications-title">Selected work</h2>
             </div>
             <p>
@@ -459,10 +290,10 @@
       <section class="section shell" id="activities" aria-labelledby="activities-title">
         <div class="section-heading reveal">
           <div>
-            <p class="section-kicker">04 / Experience &amp; academic life</p>
+            <p class="section-kicker">02 / Experience &amp; academic life</p>
             <h2 id="activities-title">Beyond the paper</h2>
           </div>
-          <p>Presenting findings, supporting the research community, and helping students build strong technical foundations.</p>
+          <p>Research experience, talks, awards, and service beyond peer-reviewed publications.</p>
         </div>
 
         <article class="research-stay reveal">
@@ -474,8 +305,8 @@
             <p class="mono research-stay-label">Research experience</p>
             <h3>Visiting Researcher</h3>
             <p>
-              <a href="https://www.utk.edu/" target="_blank" rel="noopener noreferrer">University of Tennessee</a>
-              · Hosted by <strong>Prof. Doowon Kim</strong>
+              University of Tennessee · Hosted by
+              <a href="https://doowon.github.io/" target="_blank" rel="noopener noreferrer"><strong>Prof. Doowon Kim</strong></a>
             </p>
           </div>
           <i data-lucide="building-2" aria-hidden="true"></i>
@@ -555,6 +386,146 @@
               </article>
             </div>
           </div>
+        </div>
+      </section>
+
+      <section class="impact-section" id="impact" aria-labelledby="impact-title">
+        <div class="shell impact-inner">
+          <div class="impact-heading reveal">
+            <p class="section-kicker">03 / Responsible disclosure</p>
+            <h2 id="impact-title">Two CVEs from <em>SPCA.</em></h2>
+            <p>
+              Coordinated disclosure of our HTTP/2 request-body inspection findings led to
+              two CVE assignments for AWS WAF deployments.
+            </p>
+          </div>
+
+          <div class="cve-summary reveal" aria-label="Two CVEs resulting from the SPCA research">
+            <div class="cve-list">
+              <a
+                href="https://www.cve.org/CVERecord?id=CVE-2026-13762"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span>
+                  <strong>CVE-2026-13762</strong>
+                  <small>AWS WAF with CloudFront</small>
+                </span>
+                <i data-lucide="arrow-up-right" aria-hidden="true"></i>
+              </a>
+              <a
+                href="https://www.cve.org/CVERecord?id=CVE-2026-13763"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span>
+                  <strong>CVE-2026-13763</strong>
+                  <small>AWS WAF with Application Load Balancer</small>
+                </span>
+                <i data-lucide="arrow-up-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="disclosure-note reveal">
+            <i data-lucide="badge-check" aria-hidden="true"></i>
+            <p>
+              AWS acknowledged <strong>Kyungrok Choi, Woonghee Lee, and Junbeom Hur</strong>
+              for the coordinated vulnerability disclosure.
+            </p>
+            <a
+              class="button impact-button"
+              href="https://aws.amazon.com/ko/security/security-bulletins/2026-048-aws/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              AWS security bulletin
+              <i data-lucide="arrow-up-right" aria-hidden="true"></i>
+            </a>
+          </div>
+
+          <div class="press-coverage reveal">
+            <div class="press-heading">
+              <p class="section-kicker">In the press</p>
+              <p class="mono">SPCA / WWW ’26</p>
+            </div>
+            <div class="press-list">
+              <a href="https://www.etnews.com/20260709000261" target="_blank" rel="noopener noreferrer">
+                <span class="press-source mono">ETNEWS</span>
+                <strong>인터넷 보안 ‘사각지대’ 찾은 고려대…방화벽 우회 공격 가능성 차단</strong>
+                <i data-lucide="arrow-up-right" aria-hidden="true"></i>
+              </a>
+              <a
+                href="https://www.edaily.co.kr/News/Read?newsId=03663766645512880&amp;mediaCodeNo=257"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="press-source mono">EDAILY</span>
+                <strong>AWS도 놓친 보안 허점…웹 보안 새 공격 기법 선제 규명</strong>
+                <i data-lucide="arrow-up-right" aria-hidden="true"></i>
+              </a>
+              <a
+                href="https://www.newstnt.com/news/articleView.html?idxno=709568"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="press-source mono">NEWS T&amp;T</span>
+                <strong>HTTP/2 파싱 차이로 웹 방화벽 뚫렸다…‘SPCA’로 AWS 취약점 등록 유도</strong>
+                <i data-lucide="arrow-up-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section shell" id="research" aria-labelledby="research-title">
+        <div class="section-heading reveal">
+          <div>
+            <p class="section-kicker">04 / Research focus</p>
+            <h2 id="research-title">Research focus</h2>
+          </div>
+          <p>
+            I study the gap between <strong>systems as designed</strong> and <strong>systems in the wild</strong>—measuring
+            security failures across browsers, mobile ecosystems, phishing, and web infrastructure.
+          </p>
+        </div>
+
+        <div class="research-list">
+          <article class="research-item reveal">
+            <span class="research-number mono">01</span>
+            <div>
+              <h3>Certificate validation in mobile &amp; in-app browsers</h3>
+              <p>Testing whether embedded browsing surfaces preserve the trust guarantees users expect from the open web.</p>
+            </div>
+            <i data-lucide="shield-check" aria-hidden="true"></i>
+          </article>
+
+          <article class="research-item reveal">
+            <span class="research-number mono">02</span>
+            <div>
+              <h3>Measurement of the phishing ecosystem</h3>
+              <p>Studying phishing kits, shared scripts, infrastructure, and evasion techniques through large-scale measurements.</p>
+            </div>
+            <i data-lucide="scan-search" aria-hidden="true"></i>
+          </article>
+
+          <article class="research-item reveal">
+            <span class="research-number mono">03</span>
+            <div>
+              <h3>Privacy leakage in the Android ecosystem</h3>
+              <p>Following sensitive data across apps, in-app browsers, WebViews, and the third-party SDKs connecting them.</p>
+            </div>
+            <i data-lucide="smartphone" aria-hidden="true"></i>
+          </article>
+
+          <article class="research-item reveal">
+            <span class="research-number mono">04</span>
+            <div>
+              <h3>Security of web infrastructure</h3>
+              <p>Analyzing security boundaries and unexpected interactions among CAPTCHAs, WAFs, CDNs, and modern protocols.</p>
+            </div>
+            <i data-lucide="network" aria-hidden="true"></i>
+          </article>
         </div>
       </section>
 
